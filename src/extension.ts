@@ -10,7 +10,10 @@ import {
 
 export function activate(context: ExtensionContext) {
 	const provider: HoverProvider = {
-		provideHover(document: TextDocument, position: Position) {
+		provideHover(
+			document: TextDocument,
+			position: Position,
+		): Hover | undefined {
 			const range = document.getWordRangeAtPosition(position, /-?\d+/)
 
 			if (!range) {

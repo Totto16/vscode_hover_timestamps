@@ -7,6 +7,9 @@
     "categories": [
         "Other"
     ],
+    "repository": {
+        "url": "https://github.com/Totto16/vscode_hover_timestamps.git"
+    },
     "engines": {
         "vscode": "^1.150.0"
     },
