@@ -1,0 +1,28 @@
+{
+    "name": "unix-timestamp-hover",
+    "displayName": "Unix Timestamp Hover",
+    "description": "Show human-readable dates when hovering over Unix timestamps.",
+    "version": "0.0.1",
+    "publisher": "Totto16",
+    "categories": [
+        "Other"
+    ],
+    "engines": {
+        "vscode": "^1.150.0"
+    },
+    "main": "./out/extension.js",
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "scripts": {
+        "compile": "tsc -p ./",
+        "vscode:prepublish": "npm run compile",
+        "package": "vsce package"
+    },
+    "contributes": {},
+    "devDependencies": {
+        "@types/vscode": "^1.150.0",
+        "@vscode/vsce": "^4.1.1",
+        "typescript": "^7.1.2"
+    }
+}
